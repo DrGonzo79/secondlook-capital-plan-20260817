@@ -1,0 +1,1 @@
+document.querySelectorAll('.prompts button').forEach(b=>b.addEventListener('click',async()=>{await navigator.clipboard.writeText(b.parentElement.querySelector('pre').innerText);b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1400)}));
